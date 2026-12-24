@@ -5,6 +5,8 @@ An independent, domain-neutral agent skill for generating readable BPMN and usin
 standard-library Python generator and a complete order-fulfilment example with lanes,
 decisions, replenishment, parallel packing/invoicing, systems, documents and messages.
 
+Follow the example step by step: <https://kevanwee.github.io/bpmn-workflow-skill/>
+
 It requires no Legal Engineering repositories, legal methods, model API or account.
 It produces and edits diagrams; it does not execute business tasks.
 
